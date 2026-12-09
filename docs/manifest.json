@@ -1,6 +1,6 @@
 {
   "name": "D&D Beyond → Forge",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "manifest_version": 1,
   "author": "Matt",
   "description": "Syncs D&D Beyond HP, temp HP and AC into Forge! The GM also needs the companion Chrome extension.",
@@ -10,7 +10,7 @@
     "icon": "/ddb-forge-bridge/icon.svg",
     "popover": "/ddb-forge-bridge/panel.html",
     "width": 400,
-    "height": 520
+    "height": 600
   },
   "background_url": "/ddb-forge-bridge/background.html"
 }

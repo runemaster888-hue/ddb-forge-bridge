@@ -45,3 +45,9 @@ export const hello = () => call({ type: "hello" }, 1500);
  * Resolves to { results: { [id]: { name, hp, maxHp, tempHp, ac, acParts } | { error } } }.
  */
 export const poll = (ids, { force = false } = {}) => call({ type: "poll", ids, force }, 30000);
+
+/**
+ * Keeps the bridge listening to these campaigns' Game Logs and collects new rolls.
+ * Resolves to { epoch, seq, events: [roll], campaigns: [status], recent: [roll] }.
+ */
+export const gamelog = (campaigns, since, epoch) => call({ type: "gamelog", campaigns, since, epoch }, 5000);

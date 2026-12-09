@@ -1,6 +1,6 @@
 import OBR from "./lib/obr-sdk.js";
 import * as bridge from "./lib/bridge.js";
-import { LINK_KEY, CHANNEL, parseCharacterId, escapeHtml } from "./lib/common.js";
+import { LINK_KEY, CHANNEL, FIELDS, parseCharacterId, escapeHtml, summaryLines } from "./lib/common.js";
 import { followTheme } from "./lib/theme.js";
 
 const POPOVER = "rodeo.ddb-forge-bridge/link";
@@ -66,6 +66,8 @@ async function check() {
           <span>AC <b>${s.ac}</b></span>
         </div>
         <div class="small" style="margin-top:6px">AC from: ${escapeHtml(s.acParts.join(", "))}</div>
+        ${summaryLines(Object.fromEntries(FIELDS.map((f) => [f.field, f.from(s, {})])))
+          .map((t) => `<div class="small" style="margin-top:4px">${escapeHtml(t)}</div>`).join("")}
       </div>`;
   } catch (e) {
     out.innerHTML = `<p class="err">${escapeHtml(e.message)}</p>`;

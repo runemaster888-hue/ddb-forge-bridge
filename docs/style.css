@@ -48,3 +48,8 @@ th { color: var(--muted); font-weight: 500; font-size: 12px; }
 td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 details summary { cursor: pointer; color: var(--muted); font-size: 13px; margin-top: 12px; }
 .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+label.check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text); margin: 6px 0; cursor: pointer; }
+label.check input { width: auto; margin: 0; accent-color: var(--primary); }
+label.tiny { font-size: 11px; margin: 4px 0 2px; }
+.grid4 input { padding: 6px 8px; font-size: 13px; }
+.card .stats b { font-size: 16px; }
