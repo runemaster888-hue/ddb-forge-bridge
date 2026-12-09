@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>D&amp;D Beyond → Forge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>D&amp;D Beyond → Forge</h1>
+    <div id="player" hidden><p>This is a GM tool. Your HP and AC come straight from your D&amp;D Beyond sheet, so keep updating it there.</p></div>
+    <div id="gm" hidden>
+      <div class="row" style="justify-content:space-between">
+        <span class="pill"><span id="dot" class="dot"></span><span id="state">Starting…</span></span>
+        <button id="sync" style="flex:0 0 auto">Sync now</button>
+      </div>
+      <p id="detail" class="small" style="margin-top:8px"></p>
+
+      <h2>Linked tokens</h2>
+      <div id="tokens"><p class="hint">None yet. Right-click a player's token and choose <b>Link D&amp;D Beyond character</b>.</p></div>
+
+      <details>
+        <summary>Settings</summary>
+        <label for="interval">Check D&amp;D Beyond every (seconds)</label>
+        <input id="interval" type="number" min="5" max="120" />
+        <label>Forge field codes (change only if you use a custom Forge system)</label>
+        <div class="grid4">
+          <div><label for="k-hp">HP</label><input id="k-hp" /></div>
+          <div><label for="k-maxHp">Max HP</label><input id="k-maxHp" /></div>
+          <div><label for="k-tempHp">Temp HP</label><input id="k-tempHp" /></div>
+          <div><label for="k-ac">AC</label><input id="k-ac" /></div>
+        </div>
+        <p id="system" class="small"></p>
+        <div class="row" style="margin-top:8px">
+          <button id="reset">Defaults</button>
+          <button id="saveSettings" class="primary">Save settings</button>
+        </div>
+      </details>
+    </div>
+  </main>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

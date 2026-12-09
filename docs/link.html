@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Link D&amp;D Beyond character</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1 id="title">Link D&amp;D Beyond character</h1>
+
+    <label for="ddb">D&amp;D Beyond character link or ID</label>
+    <input id="ddb" placeholder="https://www.dndbeyond.com/characters/123456789" autocomplete="off" />
+
+    <div class="row" style="margin-top:8px">
+      <button id="check">Check</button>
+    </div>
+    <div id="preview"></div>
+
+    <label for="acOverride">AC override (optional)</label>
+    <input id="acOverride" type="number" min="0" max="40" placeholder="Leave blank to use the sheet's AC" />
+    <p class="hint">Only if the AC worked out from D&amp;D Beyond is wrong for this character.</p>
+
+    <div class="row" style="margin-top:12px">
+      <button id="unlink" class="danger" hidden>Unlink</button>
+      <button id="save" class="primary">Link</button>
+    </div>
+    <p id="msg" class="err"></p>
+  </main>
+  <script type="module" src="link.js"></script>
+</body>
+</html>
