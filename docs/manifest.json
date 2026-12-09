@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "Matt",
-  "description": "Keeps Forge! HP, temp HP and AC in step with your players' D&D Beyond sheets. Needs the companion Chrome extension in the GM's browser.",
+  "description": "Syncs D&D Beyond HP, temp HP and AC into Forge! The GM also needs the companion Chrome extension.",
   "icon": "/ddb-forge-bridge/icon.svg",
   "action": {
     "title": "D&D Beyond → Forge",
